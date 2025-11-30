@@ -1,0 +1,17 @@
+*.ts
+.git/
+.gitignore
+LICENSE
+CHANGELOG.md
+README.md
+CONTRIBUTING.md
+DEVELOPMENT.md
+SECURITY.md
+package.json
+tsconfig.json
+.eslintrc.json
+.prettierrc
+.npmrc
+.vscodeignore
+.github/
+.vscode/
