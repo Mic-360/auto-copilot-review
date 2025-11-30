@@ -18,9 +18,10 @@
     {
       "label": "npm: watch",
       "type": "shell",
-      "command": "node",
+      "command": "npm",
       "args": [
-        "--watch"
+        "run",
+        "watch"
       ],
       "problemMatcher": "$tsc-watch",
       "isBackground": true,
